@@ -45,7 +45,7 @@ jobs:
       # Needed for River's CLI. There is a version of Go on Actions' base image,
       # but it's old and can't read modern `go.mod` annotations correctly.
       - name: Install Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version: "stable"
           check-latest: true
@@ -94,7 +94,7 @@ jobs:
       # Needed for River's CLI. There is a version of Go on Actions' base image,
       # but it's old and can't read modern `go.mod` annotations correctly.
       - name: Install Go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version: "stable"
           check-latest: true
